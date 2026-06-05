@@ -1,0 +1,13 @@
+{
+  "name": "pakistan-tourism",
+  "version": "1.0.0",
+  "description": "Pakistan Tourism Website with MongoDB Atlas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongodb": "^5.9.0"
+  }
+}

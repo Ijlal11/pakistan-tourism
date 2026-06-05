@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Discover Pakistan — Land of Beauty</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+  <!-- Our CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      <i class="bi bi-globe-asia-australia"></i> Discover<span>Pakistan</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#booking">Book Now</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-2">
+          <a class="btn-login" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+            <i class="bi bi-person-circle"></i> Login
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section id="home">
+  <div class="hero-content text-center text-white">
+    <p class="hero-sub">Welcome to the Land of Wonder</p>
+    <h1 class="hero-title">Discover <span>Pakistan</span></h1>
+    <p class="hero-desc">Mountains &middot; Deserts &middot; Culture &middot; History</p>
+    <a href="#destinations" class="btn-hero me-3">Explore Now <i class="bi bi-arrow-right"></i></a>
+    <a href="#booking" class="btn-hero-outline">Book a Trip</a>
+  </div>
+  <div class="scroll-down"><i class="bi bi-chevron-double-down"></i></div>
+</section>
+
+<!-- ===================== STATS ===================== -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="row text-center g-3">
+      <div class="col-6 col-md-3">
+        <h3 class="stat-num">50+</h3>
+        <p class="stat-label">Destinations</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="stat-num">10K+</h3>
+        <p class="stat-label">Happy Tourists</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="stat-num">200+</h3>
+        <p class="stat-label">Tour Packages</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="stat-num">15+</h3>
+        <p class="stat-label">Years Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DESTINATIONS ===================== -->
+<section id="destinations" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-sub">Explore</p>
+      <h2 class="section-title">Popular Destinations</h2>
+      <div class="gold-line"></div>
+      <p class="section-desc">From the mighty Karakoram to the golden Thar Desert</p>
+    </div>
+
+    <!-- Filter Buttons -->
+    <div class="text-center mb-4">
+      <button class="btn-filter active" onclick="filterDestinations('all', this)">All</button>
+      <button class="btn-filter" onclick="filterDestinations('north', this)">Northern Areas</button>
+      <button class="btn-filter" onclick="filterDestinations('historical', this)">Historical</button>
+      <button class="btn-filter" onclick="filterDestinations('coastal', this)">Coastal</button>
+      <button class="btn-filter" onclick="filterDestinations('desert', this)">Desert</button>
+    </div>
+
+    <!-- Cards -->
+    <div class="row g-4" id="destinationsGrid">
+
+      <!-- Hunza Valley -->
+      <div class="col-md-4 col-sm-6 dest-card-wrap" data-category="north">
+        <div class="dest-card">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600')">
+            <span class="dest-badge">Northern</span>
+          </div>
+          <div class="dest-body">
+            <h5>Hunza Valley</h5>
+            <p><i class="bi bi-geo-alt-fill text-danger"></i> Gilgit-Baltistan</p>
+            <p class="dest-desc">Famous for its breathtaking landscapes, ancient forts, and cherry blossoms.</p>
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="dest-price">From PKR 25,000</span>
+              <span class="dest-stars">★★★★★</span>
+            </div>
+            <a href="#booking" class="btn btn-book w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lahore -->
+      <div class="col-md-4 col-sm-6 dest-card-wrap" data-category="historical">
+        <div class="dest-card">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600')">
+            <span class="dest-badge">Historical</span>
+          </div>
+          <div class="dest-body">
+            <h5>Lahore City</h5>
+            <p><i class="bi bi-geo-alt-fill text-danger"></i> Punjab</p>
+            <p class="dest-desc">The cultural heart of Pakistan with Mughal architecture and vibrant food street.</p>
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="dest-price">From PKR 10,000</span>
+              <span class="dest-stars">★★★★★</span>
+            </div>
+            <a href="#booking" class="btn btn-book w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skardu -->
+      <div class="col-md-4 col-sm-6 dest-card-wrap" data-category="north">
+        <div class="dest-card">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600')">
+            <span class="dest-badge">Northern</span>
+          </div>
+          <div class="dest-body">
+            <h5>Skardu</h5>
+            <p><i class="bi bi-geo-alt-fill text-danger"></i> Gilgit-Baltistan</p>
+            <p class="dest-desc">Gateway to K2 and the world's highest peaks. A paradise for adventurers.</p>
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="dest-price">From PKR 30,000</span>
+              <span class="dest-stars">★★★★★</span>
+            </div>
+            <a href="#booking" class="btn btn-book w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gwadar -->
+      <div class="col-md-4 col-sm-6 dest-card-wrap" data-category="coastal">
+        <div class="dest-card">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600')">
+            <span class="dest-badge">Coastal</span>
+          </div>
+          <div class="dest-body">
+            <h5>Gwadar Beach</h5>
+            <p><i class="bi bi-geo-alt-fill text-danger"></i> Balochistan</p>
+            <p class="dest-desc">A rising gem on the Arabian Sea with stunning sunsets and fresh seafood.</p>
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="dest-price">From PKR 20,000</span>
+              <span class="dest-stars">★★★★</span>
+            </div>
+            <a href="#booking" class="btn btn-book w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thar Desert -->
+      <div class="col-md-4 col-sm-6 dest-card-wrap" data-category="desert">
+        <div class="dest-card">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=600')">
+            <span class="dest-badge">Desert</span>
+          </div>
+          <div class="dest-body">
+            <h5>Thar Desert</h5>
+            <p><i class="bi bi-geo-alt-fill text-danger"></i> Sindh</p>
+            <p class="dest-desc">Golden sand dunes, vibrant culture, and camel rides under the starry sky.</p>
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="dest-price">From PKR 15,000</span>
+              <span class="dest-stars">★★★★</span>
+            </div>
+            <a href="#booking" class="btn btn-book w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mohenjo-daro -->
+      <div class="col-md-4 col-sm-6 dest-card-wrap" data-category="historical">
+        <div class="dest-card">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600')">
+            <span class="dest-badge">Historical</span>
+          </div>
+          <div class="dest-body">
+            <h5>Mohenjo-daro</h5>
+            <p><i class="bi bi-geo-alt-fill text-danger"></i> Sindh</p>
+            <p class="dest-desc">One of the world's oldest cities, a UNESCO World Heritage Site.</p>
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="dest-price">From PKR 12,000</span>
+              <span class="dest-stars">★★★★</span>
+            </div>
+            <a href="#booking" class="btn btn-book w-100">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end row -->
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section id="gallery" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-sub">Photos</p>
+      <h2 class="section-title">Travel Gallery</h2>
+      <div class="gold-line"></div>
+      <p class="section-desc">A glimpse of Pakistan's stunning beauty</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=500" alt="Hunza Valley"/>
+          <div class="gallery-overlay"><span>Hunza Valley</span></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500" alt="Skardu"/>
+          <div class="gallery-overlay"><span>Skardu</span></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=500" alt="Lahore"/>
+          <div class="gallery-overlay"><span>Lahore</span></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=500" alt="Thar Desert"/>
+          <div class="gallery-overlay"><span>Thar Desert</span></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500" alt="Gwadar"/>
+          <div class="gallery-overlay"><span>Gwadar Beach</span></div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=500" alt="K2"/>
+          <div class="gallery-overlay"><span>K2 Base Camp</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== REVIEWS ===================== -->
+<section id="reviews" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-sub">Testimonials</p>
+      <h2 class="section-title">What Tourists Say</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <!-- Reviews loaded from MongoDB -->
+    <div class="row g-4 mb-5" id="reviewsContainer">
+      <div class="col-12 text-center" style="color: var(--muted)">
+        <i class="bi bi-arrow-clockwise spin"></i> Loading reviews...
+      </div>
+    </div>
+
+    <!-- Review Form -->
+    <div class="review-form-box mx-auto">
+      <h4 class="mb-1 text-center">Share Your Experience</h4>
+      <p class="text-center mb-4" style="color: var(--muted); font-size: 0.85rem">Your review helps other travelers</p>
+      <div id="reviewMsg" class="alert d-none"></div>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <input type="text" id="reviewName" class="form-control" placeholder="Your Name *"/>
+        </div>
+        <div class="col-md-6">
+          <select id="reviewDestination" class="form-select">
+            <option value="">Select Destination</option>
+            <option>Hunza Valley</option>
+            <option>Lahore City</option>
+            <option>Skardu</option>
+            <option>Gwadar Beach</option>
+            <option>Thar Desert</option>
+            <option>Mohenjo-daro</option>
+          </select>
+        </div>
+        <div class="col-12">
+          <label class="form-label">Your Rating</label>
+          <div class="star-rating" id="starRating">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <input type="hidden" id="ratingValue" value="0"/>
+        </div>
+        <div class="col-12">
+          <textarea id="reviewText" class="form-control" rows="3" placeholder="Write your review... *"></textarea>
+        </div>
+        <div class="col-12">
+          <button class="btn-primary-custom" onclick="submitReview()">
+            <i class="bi bi-send"></i> Submit Review
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BOOKING ===================== -->
+<section id="booking" class="section-padding">
+  <div class="container">
+    <div class="row align-items-center g-5">
+
+      <!-- Left Text -->
+      <div class="col-lg-5 text-white">
+        <p class="section-sub">Plan Your Trip</p>
+        <h2 class="section-title">Ready to Explore Pakistan?</h2>
+        <div class="gold-line" style="margin: 18px 0;"></div>
+        <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.9;">
+          Fill the form and our team will contact you within 24 hours with a customized tour plan.
+        </p>
+        <ul class="booking-features mt-4">
+          <li><i class="bi bi-check-circle-fill"></i> Free Cancellation within 48hrs</li>
+          <li><i class="bi bi-check-circle-fill"></i> Best Price Guarantee</li>
+          <li><i class="bi bi-check-circle-fill"></i> 24/7 Customer Support</li>
+          <li><i class="bi bi-check-circle-fill"></i> Expert Local Guides</li>
+        </ul>
+      </div>
+
+      <!-- Right Form -->
+      <div class="col-lg-7">
+        <div class="booking-form-box">
+          <h4 class="mb-4 text-center">Book Your Tour</h4>
+          <div id="bookingMsg" class="alert d-none"></div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" id="bookName" class="form-control" placeholder="Full Name *"/>
+            </div>
+            <div class="col-md-6">
+              <input type="email" id="bookEmail" class="form-control" placeholder="Email Address *"/>
+            </div>
+            <div class="col-md-6">
+              <input type="tel" id="bookPhone" class="form-control" placeholder="Phone Number *"/>
+            </div>
+            <div class="col-md-6">
+              <select id="bookDestination" class="form-select">
+                <option value="">Select Destination *</option>
+                <option>Hunza Valley</option>
+                <option>Lahore City</option>
+                <option>Skardu</option>
+                <option>Gwadar Beach</option>
+                <option>Thar Desert</option>
+                <option>Mohenjo-daro</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <input type="date" id="bookDate" class="form-control"/>
+            </div>
+            <div class="col-md-6">
+              <select id="bookPersons" class="form-select">
+                <option value="">No. of Persons *</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3-5</option>
+                <option>6-10</option>
+                <option>10+</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <textarea id="bookMessage" class="form-control" rows="3" placeholder="Special requests or notes..."></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn-primary-custom" onclick="submitBooking()">
+                <i class="bi bi-calendar-check"></i> Confirm Booking
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-sub">Get In Touch</p>
+      <h2 class="section-title">Contact Us</h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="row g-5">
+
+      <!-- Contact Info -->
+      <div class="col-lg-5">
+        <div class="contact-info-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <div><h6>Address</h6><p>Blue Area, Islamabad, Pakistan</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-telephone-fill"></i>
+          <div><h6>Phone</h6><p>+92 300 1234567</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-envelope-fill"></i>
+          <div><h6>Email</h6><p>info@discoverpakistan.com</p></div>
+        </div>
+        <div class="contact-info-item">
+          <i class="bi bi-clock-fill"></i>
+          <div><h6>Working Hours</h6><p>Mon–Sat: 9AM – 6PM</p></div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-7">
+        <div id="contactMsg" class="alert d-none"></div>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <input type="text" id="contactName" class="form-control" placeholder="Your Name *"/>
+          </div>
+          <div class="col-md-6">
+            <input type="email" id="contactEmail" class="form-control" placeholder="Email Address *"/>
+          </div>
+          <div class="col-12">
+            <input type="text" id="contactSubject" class="form-control" placeholder="Subject"/>
+          </div>
+          <div class="col-12">
+            <textarea id="contactMessage" class="form-control" rows="5" placeholder="Your Message *"></textarea>
+          </div>
+          <div class="col-12">
+            <button class="btn-primary-custom" onclick="submitContact()">
+              <i class="bi bi-send-fill"></i> Send Message
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <span class="footer-brand"><i class="bi bi-globe-asia-australia"></i> DiscoverPakistan</span>
+        <p class="footer-text">Your trusted partner for exploring the hidden gems of Pakistan. We make your dream trip a reality.</p>
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#booking">Book Now</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-6">
+        <h6 class="footer-heading">Destinations</h6>
+        <ul class="footer-links">
+          <li><a href="#">Hunza Valley</a></li>
+          <li><a href="#">Skardu</a></li>
+          <li><a href="#">Lahore</a></li>
+          <li><a href="#">Gwadar</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Newsletter</h6>
+        <p class="footer-text mb-3">Subscribe for travel deals and updates</p>
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Enter your email"/>
+          <button class="btn-newsletter">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-hr"/>
+    <p class="text-center footer-copy">&copy; 2024 Discover Pakistan. All Rights Reserved. Made with ❤️ for Pakistan</p>
+  </div>
+</footer>
+
+<!-- ===================== LOGIN MODAL ===================== -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content modal-custom">
+      <div class="modal-header border-0">
+        <h5 class="modal-title">Welcome Back</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body px-4 pb-4">
+        <ul class="nav nav-pills nav-fill mb-4" id="authTabs">
+          <li class="nav-item">
+            <button class="nav-link active" onclick="showTab('login')">Login</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" onclick="showTab('register')">Register</button>
+          </li>
+        </ul>
+        <div id="authMsg" class="alert d-none mb-3"></div>
+
+        <!-- Login Form -->
+        <div id="loginTab">
+          <div class="mb-3">
+            <input type="email" id="loginEmail" class="form-control" placeholder="Email Address"/>
+          </div>
+          <div class="mb-3">
+            <input type="password" id="loginPassword" class="form-control" placeholder="Password"/>
+          </div>
+          <button class="btn-primary-custom" onclick="loginUser()">
+            <i class="bi bi-box-arrow-in-right"></i> Login
+          </button>
+        </div>
+
+        <!-- Register Form -->
+        <div id="registerTab" style="display: none;">
+          <div class="mb-3">
+            <input type="text" id="regName" class="form-control" placeholder="Full Name"/>
+          </div>
+          <div class="mb-3">
+            <input type="email" id="regEmail" class="form-control" placeholder="Email Address"/>
+          </div>
+          <div class="mb-3">
+            <input type="password" id="regPassword" class="form-control" placeholder="Password"/>
+          </div>
+          <button class="btn-primary-custom" onclick="registerUser()">
+            <i class="bi bi-person-plus"></i> Create Account
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- MongoDB Config (load FIRST) -->
+<script src="config.js"></script>
+<!-- Main JS (load AFTER config) -->
+<script src="main.js"></script>
+
+</body>
+</html>
